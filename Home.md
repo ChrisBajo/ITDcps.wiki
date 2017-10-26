@@ -1,2 +1,2 @@
 Welcome to the ITDcps wiki!
-![](https://imgur.com/ahOQpY8)
+![]([Imgur](https://i.imgur.com/ahOQpY8.jpg))
